@@ -1,0 +1,30 @@
+{
+  "name": "mostaql-monitor",
+  "version": "1.0.0",
+  "description": "Continuously monitors the latest software development projects on Mostaql.com and sends Telegram notifications for new, matching projects.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "postinstall": "playwright install --with-deps chromium"
+  },
+  "keywords": [
+    "mostaql",
+    "playwright",
+    "scraper",
+    "telegram",
+    "monitor",
+    "automation"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "dotenv": "^16.4.5",
+    "chalk": "^5.3.0",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
